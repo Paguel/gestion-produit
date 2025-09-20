@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G-Produit</title>
+    <link rel="stylesheet" href="./src/output.css">
+</head>
+<body class="bg-gray-50">
+
+    <header class="container py-5 mx-auto flex justify-between text-xl items-center">
+        <h1 class="font-bold">G-produit</h1>
+            <ul class="flex gap-5">
+                <li><a href="#">Hom</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Voir-Produit</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+    </header>
+
+    <main class="container mx-auto py-2">
+        <form id="gestion-produit" class="space-x-4 max-w-md mx-auto shadow-md w-full p-20 bg-white rounded">
+            <h1 class="font-bold text-4xl py-8 text-center">G-produit</h1>
+
+            <div>
+                <label for="name" class="mb-4">nom_produit</label>
+                <input type="text" id="name" class="bg-gray-100 rounded border focus:outline-none w-full p-2 mb-4">
+            </div>
+
+            <div class="flex flex-col">
+                <label for="name" class="mb-4">prix</label>
+                <input type="number" id="prix" class="bg-gray-100 rounded border focus:outline-none w-full p-2">
+            </div>
+
+            <div class="text-center py-4 flex gap-2 font-medium">
+                <button type="submit" class="rounded bg-blue-300 w-full p-2 hover:bg-green-400 text-white">Ajouter</button>
+            </div>
+
+            <h3 class="font-bold text-blue-950">liste_produit</h3>
+            <p id="resultat"></p>
+        </form>
+    </main>
+
+    <script src="gproduit.js"></script>
+</body>
+</html>
